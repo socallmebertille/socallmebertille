@@ -1,11 +1,9 @@
-<svg width="100%" height="26" viewBox="0 0 210 26" xmlns="http://www.w3.org/2000/svg">
-  <text x="105" y="20"
-        text-anchor="middle"
-        fill="#0969da"
+<svg width="100%" height="19" viewBox="0 0 168 19" xmlns="http://www.w3.org/2000/svg">
+  <text x="0" y="15.25"
+        fill="#0366d6"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-        font-size="26"
-        font-weight="600"
-        letter-spacing="0.5">
+        font-size="20"
+        font-weight="700">
     Project Summary
   </text>
 </svg>
