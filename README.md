@@ -7,7 +7,7 @@
 
 <details>
 <summary>
-  <img src="img/project_summary.svg" width="17.15%"/>
+  <img src="img/project_summary.svg" width="17.15%" align="absmiddle"/>
 </summary>
 
 ### `> Systems & Graphics`
